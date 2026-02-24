@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<PathList>
+  <Path From="C:\File Synch 1" To="D:\File Synch 1" Status="Running" Mode="OneWay"></Path>
+  <Path From="C:\File Synch 2" To="D:\File Synch 2" Status="Running" Mode="TwoWay"></Path>
+</PathList>

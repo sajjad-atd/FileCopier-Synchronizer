@@ -1,0 +1,9 @@
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.exe
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.pdb
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\obj\Debug\ResolveAssemblyReference.cache
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.Properties.Resources.resources
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\obj\Debug\GenerateResource-ResGen.read.1.tlog
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\obj\Debug\GenerateResource-ResGen.write.1.tlog
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\bin\Debug\FileCopier.exe
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\bin\Debug\FileCopier.pdb
+D:\My Progames\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.FileSynchronizer.resources

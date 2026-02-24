@@ -1,0 +1,26 @@
+C:\Documents and Settings\sajjadbahadar\My Documents\Visual Studio 2005\Projects\FileCopier\FileCopier\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\sajjadbahadar\My Documents\Visual Studio 2005\Projects\FileCopier\FileCopier\obj\Debug\FileCopier.Form1.resources
+C:\Documents and Settings\sajjadbahadar\My Documents\Visual Studio 2005\Projects\FileCopier\FileCopier\obj\Debug\FileCopier.Properties.Resources.resources
+C:\Documents and Settings\sajjadbahadar\My Documents\Visual Studio 2005\Projects\FileCopier\FileCopier\obj\Debug\FileCopier.csproj.GenerateResource.Cache
+C:\Documents and Settings\sajjadbahadar\My Documents\Visual Studio 2005\Projects\FileCopier\FileCopier\bin\Debug\FileCopier.exe
+C:\Documents and Settings\sajjadbahadar\My Documents\Visual Studio 2005\Projects\FileCopier\FileCopier\bin\Debug\FileCopier.pdb
+C:\Documents and Settings\sajjadbahadar\My Documents\Visual Studio 2005\Projects\FileCopier\FileCopier\obj\Debug\FileCopier.exe
+C:\Documents and Settings\sajjadbahadar\My Documents\Visual Studio 2005\Projects\FileCopier\FileCopier\obj\Debug\FileCopier.pdb
+D:\Sajjad\FileCopier\FileCopier\obj\Debug\FileCopier.exe
+D:\Sajjad\FileCopier\FileCopier\obj\Debug\FileCopier.pdb
+D:\Sajjad\FileCopier\FileCopier\obj\Debug\ResolveAssemblyReference.cache
+D:\Sajjad\FileCopier\FileCopier\obj\Debug\FileCopier.Form1.resources
+D:\Sajjad\FileCopier\FileCopier\obj\Debug\FileCopier.Properties.Resources.resources
+D:\Sajjad\FileCopier\FileCopier\obj\Debug\FileCopier.csproj.GenerateResource.Cache
+D:\Sajjad\FileCopier\FileCopier\bin\Debug\FileCopier.exe
+D:\Sajjad\FileCopier\FileCopier\bin\Debug\FileCopier.pdb
+D:\Sajjad\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.exe
+D:\Sajjad\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.pdb
+D:\Sajjad\FileCopier[Synchronizer]\FileCopier\obj\Debug\ResolveAssemblyReference.cache
+D:\Sajjad\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.Form1.resources
+D:\Sajjad\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.Properties.Resources.resources
+D:\Sajjad\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.csproj.GenerateResource.Cache
+D:\Sajjad\FileCopier[Synchronizer]\FileCopier\bin\Debug\FileCopier.exe
+D:\Sajjad\FileCopier[Synchronizer]\FileCopier\bin\Debug\FileCopier.pdb
+D:\Sajjad\Misc Prog\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.exe
+D:\Sajjad\Misc Prog\FileCopier[Synchronizer]\FileCopier\obj\Debug\FileCopier.pdb
